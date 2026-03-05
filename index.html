@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+  .a{
+    height: 30px;
+    border-radius: 10px;
+    padding-left: 10px;
+  }
+    a{
+      display: block;
+    }
+    table{
+      border-collapse: collapse;
+    }
+  </style>
+  <title></title>
+</head>
+<body>
+  <header>
+    <nav>
+      <menu>
+        <a href="#">INÍCIO</a>
+        <a href="#">SERVIÇOS</a>
+        <a href="#">REGISTRO</a>
+        <a href="#">CONCACT</a>
+      </menu>
+    </nav>
+  </header>
+  <table border="1">
+    <tr>
+      <td>África</td>
+      <td>Burkina Faso</td>
+      <td>Guiné-Bissau</td>
+      <td>Mali</td>
+      <td>RD congo</td>
+    </tr>
+     <tr>
+      <td>Ásia</td>
+      <td>Japão</td>
+      <td>Irão</td>
+      <td rowspan="2">Russia</td>
+      <td>China</td>
+    </tr>
+     <tr>
+      <td>Europa</td>
+      <td>Dinamarca</td>
+      <td>Suécia</td>
+      <td>Itália</td>
+    </tr>
+     <tr>
+      <td>América</td>
+      <td>México</td>
+      <td>Canada</td>
+      <td>Venezuela</td>
+      <td>jamaica</td>
+    </tr>
+  </table>
+  <form action="" method="post">
+    <label for="em">Email:</label>
+    <input type="email" class="a" id="em" placeholder="Insira Email"><br><br>
+    
+    <label for="nom">Nome:</label>
+    <input type="text" id="nom" class="a" placeholder="Nome do Usuário"><br><br>
+    
+    <label for="pass">Password:</label>
+    <input type="password" class="a" id="pass" placeholder="password"><br>
+    <p>Estado civil:</p>
+    <input type="radio" name="es" id="ca"><label for="ca">Casado(a)</label>
+    <input type="radio" name="es" id="so">
+    <label for="so">Solteira(a)</label>
+    <input type="radio" name="es" id="ou">
+    <label for="ou">Outro</label><br><br>
+  
+    <input type="checkbox" name="" id="ci">
+    <label for="ci">curso informática</label>
+    <br>
+    <input type="checkbox" name="" id="id">
+    <label for="id">18+</label>
+    <br>
+    <input type="checkbox" name="" id="lr">
+    <label for="lr">Leitura</label>
+    <br>
+    <input type="checkbox" name="" id="esto">
+    <label for="esto">Estudante</label>
+    <br>
+    <input type="checkbox" name="" id="tr">
+    <label for="tr">Trabalho</label><br>
+   <input type="submit" value="Registrar">
+  </form>
+</body>
+</html>
